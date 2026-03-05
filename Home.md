@@ -1,1 +1,1 @@
-# Wiki Home
+Elke pagina verwijst naar een uniek Github Topic. Een project kan meerdere topics krijgen toegewezen. Per pagina zijn de projecten terug te vinden die dit specifieke topic hebben opgenomen. 
