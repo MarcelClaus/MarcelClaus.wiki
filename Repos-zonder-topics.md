@@ -1,7 +1,5 @@
 # Repos zonder topics
 
-Deze repositories hebben nog geen GitHub topics ingesteld.
-
 Terug naar [[Overview]].
 
 - [AfstandCalculator](https://github.com/MarcelClaus/AfstandCalculator)
@@ -55,4 +53,3 @@ Terug naar [[Overview]].
 - [WAPDWebAPIServerBoekClub](https://github.com/MarcelClaus/WAPDWebAPIServerBoekClub)
 - [WAPDWebAPIServerRestaurant](https://github.com/MarcelClaus/WAPDWebAPIServerRestaurant)
 - [WieBetaaltWatRazorPages](https://github.com/MarcelClaus/WieBetaaltWatRazorPages)
-
