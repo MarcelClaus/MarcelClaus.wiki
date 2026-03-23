@@ -5,10 +5,10 @@ Dit overzicht is automatisch gegenereerd uit GitHub repository topics.
 ## Topics
 
 - [[Topics/entity-framework|entity-framework]] (4)
+- [[Topics/maui|maui]] (3)
 - [[Topics/sqlite|sqlite]] (3)
 - [[Topics/database|database]] (2)
 - [[Topics/json|json]] (2)
-- [[Topics/maui|maui]] (2)
 - [[Topics/rest-api|rest-api]] (2)
 - [[Topics/asp-net|asp-net]] (1)
 - [[Topics/brainwaves|brainwaves]] (1)
